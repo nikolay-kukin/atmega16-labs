@@ -1,28 +1,57 @@
-# ATmega16Labs
+# ATmega16 Labs
 
-Репозиторий содержит лабораторные работы по программированию микроконтроллера ATmega16, а также три калькулятора, разработанные в рамках подготовки к экзамену.
+Учебный embedded-репозиторий с лабораторными работами по ATmega16 и тремя демонстрационными калькуляторами для Proteus.
 
-## Структура репозитория
+## Инструменты
 
-[LabsDocs](https://github.com/lectorem-dev/ATmega16Labs/tree/main/LaboratoryWork/LabsDocs) — оформленные отчёты по шести лабораторным работам.
+- ATmega16
+- Proteus для схем и симуляции
+- Atmel Studio / AVR toolchain для исходников на C
 
-[Calculators](https://github.com/lectorem-dev/ATmega16Labs/tree/main/Calculators) — три калькулятора, реализующие ввод двоичных чисел через порт и отображение результата разными способами:
+## Структура
 
-  1. [**LCD Calculator**](https://github.com/lectorem-dev/ATmega16Labs/tree/main/Calculators/LCD%20display) — вывод результата на LCD-дисплей.
-  2. [**LED Calculator**](https://github.com/lectorem-dev/ATmega16Labs/tree/main/Calculators/LED%20output) — вывод результата с помощью 8 светодиодов (LED), отображающих число в двоичном формате.
-  3. [**7-Segment Calculator**](https://github.com/lectorem-dev/ATmega16Labs/tree/main/Calculators/Seven-segment%20indicator) — вывод результата на группу семисегментных индикаторов.
+```text
+LaboratoryWork/         исходники лабораторных работ
+LaboratoryWork/LabsDocs PDF-отчёты с пояснениями к лабораторным
+Calculators/            Proteus-проекты калькуляторов
+```
 
-### Общий принцип работы
-Все три калькулятора принимают два 4-битных числа с порта микроконтроллера и выполняют одну из операций: сложение, вычитание, умножение или деление. Выбор операции осуществляется с помощью отдельных входов. 
+## Лабораторные
+
+В `LaboratoryWork/` лежат C-файлы лабораторных работ:
+
+- `Laba-2.c`
+- `Laba-3-1.c`
+- `Laba-3-2.c`
+- `Laba-5.c`
+
+PDF-отчёты оставлены в `LaboratoryWork/LabsDocs/`, потому что содержат учебные пояснения к работам.
+
+## Калькуляторы
+
+Три Proteus-проекта принимают два 4-битных числа с порта микроконтроллера и выполняют одну из операций: сложение, вычитание, умножение или деление.
+
+- `Calculators/LCD display/` — вывод результата на LCD-дисплей.
+- `Calculators/LED output/` — вывод результата на 8 светодиодов.
+- `Calculators/Seven-segment indicator/` — вывод результата на семисегментные индикаторы.
+
+## Как открыть
+
+1. Откройте нужный `.pdsprj` в Proteus.
+2. Проверьте подключение портов и входов операции на схеме.
+3. Запустите симуляцию.
+4. Для изменения логики используйте C-исходники лабораторных или проектные файлы Atmel Studio внутри папок калькуляторов.
+
+## Скриншоты
 
 ### LCD Calculator
 
-![LCD](https://github.com/lectorem-dev/ATmega16Labs/blob/main/Calculators/LCD%20display/Proteus.png)
+![LCD](Calculators/LCD%20display/Proteus.png)
 
 ### LED Calculator
 
-![LED](https://github.com/lectorem-dev/ATmega16Labs/blob/main/Calculators/LED%20output/Proteus.png)
+![LED](Calculators/LED%20output/Proteus.png)
 
 ### 7-Segment Calculator
 
-![7-Segment](https://github.com/lectorem-dev/ATmega16Labs/blob/main/Calculators/Seven-segment%20indicator/Proteus.png)
+![7-Segment](Calculators/Seven-segment%20indicator/Proteus.png)
